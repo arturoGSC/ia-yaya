@@ -164,7 +164,29 @@ button{border:0;background:var(--ink);color:white;padding:13px 18px;font:700 12p
 #comparte{padding-top:124px}
 #comparte,.section{scroll-margin-top:100px}
 }
-</style><style id="nav12">@media(min-width:681px){.nav{display:grid;grid-template-columns:1fr repeat(3,auto) 1fr;column-gap:38px;align-items:center}.navlinks{display:contents}.brand{justify-self:start}.navlinks a{white-space:nowrap}.lang{justify-self:end}}</style><style id="gap1">@media(min-width:761px){#puente{padding-bottom:24px}#puente .pj-note{margin-bottom:0}#encuentra{padding-top:36px}}#encuentra h2 em{white-space:nowrap}</style></head>
+</style><style id="nav12">@media(min-width:681px){.nav{display:grid;grid-template-columns:1fr repeat(3,auto) 1fr;column-gap:38px;align-items:center}.navlinks{display:contents}.brand{justify-self:start}.navlinks a{white-space:nowrap}.lang{justify-self:end}}</style><style id="gap2">
+/* Espaciado constante entre secciones: escritorio 80px, movil 56px (mitad arriba + mitad abajo) */
+@media(min-width:761px){
+.section,#pasos{padding-top:40px;padding-bottom:40px}
+#comparte.section{padding-bottom:40px}
+.hero{padding-top:40px;padding-bottom:40px}
+.footer{padding-top:40px}
+}
+@media(max-width:760px){
+.section,#pasos{padding-top:28px;padding-bottom:28px}
+#comparte.section{padding-top:72px;padding-bottom:28px}
+.hero{padding-top:28px;padding-bottom:28px}
+.footer{padding-top:28px}
+}
+.footer p[data-i18n=fP]{font-size:19px;color:var(--copper)}
+.footer p[data-i18n=fA],.footer p[data-i18n=fB]{font-size:clamp(26px,2.7vw,36px);line-height:1.15;color:var(--ink)}
+.footer p[data-i18n=fA] em,.footer p[data-i18n=fB] em{font-style:normal;color:var(--copper)}
+@media(min-width:761px){.footergrid{grid-template-columns:1fr 1.5fr 1.5fr}}
+@media(max-width:760px){.footer p[data-i18n=fA],.footer p[data-i18n=fB]{font-size:28px}}
+#puente .pj-note{margin-bottom:0}
+.section .wrap>p:last-child{margin-bottom:0}
+#encuentra h2 em{white-space:nowrap}
+</style></head>
 <body>
 <header class="nav"><a class="brand" href="#inicio">IA YAYA</a>
 <nav class="navlinks" aria-label="Navegación"><a href="#comparte" data-i18n="nav1">Comparte</a><a href="#encuentra" data-i18n="nav2">Encuentra</a><a href="#nace" data-i18n="nav3">Cómo nace</a>
@@ -212,7 +234,7 @@ button{border:0;background:var(--ink);color:white;padding:13px 18px;font:700 12p
 <div class="pj-note"><div class="pj-ic"><svg viewBox="0 0 96 72" width="66" height="50" aria-hidden="true"><g stroke="#171614" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 58V40C12 22 28 12 48 12s36 10 36 28v18z" fill="#e8c96a"/><path d="M30 24l8 12M46 20l8 14M62 24l8 12" fill="none"/></g></svg></div><div><div class="pj-k" data-i18n="pcromosK">El ejemplo del pan</div><p data-i18n="pcromosP">Una abuela golpea el pan por debajo <em>para saber si está hecho</em>. Parece una tontería, pero es un truco suyo, vivido. Cuando lo cuenta, otra persona aprende y cuenta el suyo. De lo más sencillo a lo más profundo: <em>todo es bienvenido</em>.</p></div></div>
 </div></section>
 <section class="section" id="encuentra"><div class="wrap"><div class="section-head"><div class="section-num" data-i18n="n2">Encuentra</div><h2 data-i18n="meetT">Y después, conversar <em>cara a cara</em>.</h2></div><p class="plain" data-i18n="meetP">Es la intención del movimiento: crear momentos de encuentro entre personas, de una en una o en grupo. Cuando alguien cuenta y otro escucha, pueden nacer aprendizajes, ideas e incluso proyectos. Ninguna pantalla ni programa sustituye <strong>ese encuentro</strong>. Aún no hay fechas ni lugares.</p></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><div class="section-num" data-i18n="n3">Reconocer</div><h2 data-i18n="recT"><em>Reconocemos</em> las aportaciones</h2></div><p class="plain" data-i18n="recP">• Cada semana: visibilidad en la web, con alias e ilustración y siempre con tu permiso, y el sello digital verificable de Innovador IA YAYA.<br>• Cada mes: cocreación online con el equipo del Ecosystem Builder Program de Global Startup Cities.<br>• Cada año: invitación al Unique Summit, sin viaje ni alojamiento incluidos.<br>En las campañas, la cocreación será con la entidad colaboradora y la invitación anual, a la actividad acordada con ella.<br>Para optar, <strong>marca la casilla</strong> de reconocimientos del formulario.</p></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><div class="section-num" data-i18n="n3">Reconocer</div><h2 data-i18n="recT"><em>Reconocemos</em> las&nbsp;aportaciones</h2></div><p class="plain" data-i18n="recP">• Cada semana: visibilidad en la web, con alias e ilustración y siempre con tu permiso, y el sello digital verificable de Innovador IA YAYA.<br>• Cada mes: cocreación online con el equipo del Ecosystem Builder Program de Global Startup Cities.<br>• Cada año: invitación al Unique Summit, sin viaje ni alojamiento incluidos.<br>En las campañas, la cocreación será con la entidad colaboradora y la invitación anual, a la actividad acordada con ella.<br>Para optar, <strong>marca la casilla</strong> de reconocimientos del formulario.</p></div></section>
 <section class="section" id="nace"><div class="wrap"><div class="section-head"><div class="section-num" data-i18n="n4">Cómo nace</div><h2 data-i18n="bornT">De dónde viene.</h2></div><p class="plain" data-i18n="bornP">El movimiento 0,01 nace de IA YAYA, la propuesta con la que participamos en la convocatoria KNOWCASE de la Fundación Cotec y Sónar+D. Aquella convocatoria nos puso en marcha, y el movimiento sigue adelante. Gracias a la Fundación Cotec y a Sónar+D por habernos dado ese impulso.</p><p class="plain" data-i18n="bornP2">El movimiento 0,01 es un proyecto de <a href="https://mareate.es/docs/Asturias50.pdf">Asturias50</a>, lanzado desde <a href="https://mareate.es/">maréaTE</a>. Gracias a <a href="https://specialthanksstudios.com/">Special Thanks Studios</a> por la colaboración con la que empezó esta idea.</p></div></section>
 </main>
 <footer class="footer"><div class="wrap footergrid"><div><h3 data-i18n="fT">IA YAYA</h3><p data-i18n="fP">Movimiento 0,01</p></div><div><p data-i18n="fA"><strong>La tecnología</strong><br>es la herramienta.</p></div><div><p data-i18n="fB"><strong>Las personas</strong><br>dejan la <em>huella</em>.</p></div></div></footer>
