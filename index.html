@@ -343,4 +343,5 @@ window.goatcounter = {
 </style>
 
 <style id="fit-v4">@media (min-width:821px){ #comparte .td-grid{align-items:start} #comparte .td-left .share-fig{flex:0 0 auto;min-height:auto} } #comparte .share-fig{position:relative} #comparte .share-fig.wide:not(.played) .playx{left:auto;right:12px;bottom:12px;top:auto;transform:none}</style>
+<script id="row-align">(function(){function al(){var l=document.querySelector("#comparte .td-left"),f=document.querySelector("#comparte .share-form");if(!l||!f)return;if(window.innerWidth<=820){l.style.marginTop="";return;}l.style.marginTop="";var d=Math.round(f.getBoundingClientRect().top-l.getBoundingClientRect().top);l.style.marginTop=(d>0?d:0)+"px";}window.addEventListener("load",function(){setTimeout(al,150)});setTimeout(al,400);setTimeout(al,1500);window.addEventListener("resize",al);})();</script>
 </body></html>
